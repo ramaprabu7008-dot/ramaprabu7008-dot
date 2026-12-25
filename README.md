@@ -20,4 +20,5 @@ I am a **Python & AI Engineer** and **MERN Full-Stack Developer** building pract
 
 ### Connect with Me
 - **GitHub:** [@ramaprabu7008-dot](https://github.com/ramaprabu7008-dot)
+- **LinkedIn:** [Ramaprabu R A](https://www.linkedin.com/in/ramaprabu-r-a-ab1853342/)
 - **Email:** ramaprabu7008@gmail.com
